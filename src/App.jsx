@@ -1,13 +1,11 @@
-import './App.css'
+import './App.css';
 
 function App() {
-
-
-  return (
-    <>     
-      <h2>react route</h2>      
-    </>
-  )
+	return (
+		<>
+			<h2>react route</h2>
+		</>
+	);
 }
 
-export default App
+export default App;

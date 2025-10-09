@@ -1,0 +1,382 @@
+[
+	{
+		"image": "https://i.ibb.co.com/h19Yy5z5/demo-app-1.webp",
+		"title": "TaskFlow Manager",
+		"companyName": "Company A",
+		"id": 1,
+		"description": "A beautiful app for managing tasks.",
+		"size": 15,
+		"reviews": 450,
+		"ratingAvg": 4.5,
+		"downloads": 12000,
+		"ratings": [
+			{ "name": "1 star", "count": 10 },
+			{ "name": "2 star", "count": 20 },
+			{ "name": "3 star", "count": 30 },
+			{ "name": "4 star", "count": 100 },
+			{ "name": "5 star", "count": 300 }
+		],
+		"status": "trending"
+	},
+	{
+		"image": "https://i.ibb.co.com/gMfYPTFd/demo-app-2.webp",
+		"title": "Expense Tracker Pro",
+		"companyName": "Company B",
+		"id": 2,
+		"description": "An app for tracking your expenses.",
+		"size": 25,
+		"reviews": 320,
+		"ratingAvg": 4.2,
+		"downloads": 9000,
+		"ratings": [
+			{ "name": "1 star", "count": 5 },
+			{ "name": "2 star", "count": 10 },
+			{ "name": "3 star", "count": 25 },
+			{ "name": "4 star", "count": 85 },
+			{ "name": "5 star", "count": 195 }
+		],
+		"status": "trending"
+	},
+	{
+		"image": "https://i.ibb.co.com/N66P9Rkj/demo-app-3.webp",
+		"title": "LinguaLearn",
+		"companyName": "Company C",
+		"id": 3,
+		"description": "A fun app for learning new languages.",
+		"size": 20,
+		"reviews": 290,
+		"ratingAvg": 4.1,
+		"downloads": 7000,
+		"ratings": [
+			{ "name": "1 star", "count": 8 },
+			{ "name": "2 star", "count": 15 },
+			{ "name": "3 star", "count": 40 },
+			{ "name": "4 star", "count": 80 },
+			{ "name": "5 star", "count": 147 }
+		],
+		"status": "trending"
+	},
+	{
+		"image": "https://i.ibb.co.com/twbQwb7L/demo-app-4.webp",
+		"title": "FitTrack Pro",
+		"companyName": "Company D",
+		"id": 4,
+		"description": "A fitness app for tracking your workouts.",
+		"size": 30,
+		"reviews": 500,
+		"ratingAvg": 4.6,
+		"downloads": 15000,
+		"ratings": [
+			{ "name": "1 star", "count": 15 },
+			{ "name": "2 star", "count": 25 },
+			{ "name": "3 star", "count": 50 },
+			{ "name": "4 star", "count": 200 },
+			{ "name": "5 star", "count": 225 }
+		],
+		"status": "trending"
+	},
+	{
+		"image": "https://i.ibb.co.com/F4Gym9xp/demo-app-5.webp",
+		"title": "SoundWave",
+		"companyName": "Company E",
+		"id": 5,
+		"description": "A music app for discovering new artists.",
+		"size": 40,
+		"reviews": 600,
+		"ratingAvg": 4.3,
+		"downloads": 18000,
+		"ratings": [
+			{ "name": "1 star", "count": 20 },
+			{ "name": "2 star", "count": 30 },
+			{ "name": "3 star", "count": 60 },
+			{ "name": "4 star", "count": 150 },
+			{ "name": "5 star", "count": 350 }
+		],
+		"status": "trending"
+	},
+	{
+		"image": "https://i.ibb.co.com/bM5TND2V/demo-app-6.webp",
+		"title": "TravelMate",
+		"companyName": "Company F",
+		"id": 6,
+		"description": "A travel app for planning your next adventure.",
+		"size": 25,
+		"reviews": 400,
+		"ratingAvg": 4.4,
+		"downloads": 12000,
+		"ratings": [
+			{ "name": "1 star", "count": 10 },
+			{ "name": "2 star", "count": 20 },
+			{ "name": "3 star", "count": 40 },
+			{ "name": "4 star", "count": 120 },
+			{ "name": "5 star", "count": 220 }
+		],
+		"status": "trending"
+	},
+	{
+		"image": "https://i.ibb.co.com/h19Yy5z5/demo-app-1.webp",
+		"title": "PhotoEdit Studio",
+		"companyName": "Company G",
+		"id": 7,
+		"description": "A photography app for editing your photos.",
+		"size": 50,
+		"reviews": 550,
+		"ratingAvg": 4.7,
+		"downloads": 20000,
+		"ratings": [
+			{ "name": "1 star", "count": 5 },
+			{ "name": "2 star", "count": 10 },
+			{ "name": "3 star", "count": 30 },
+			{ "name": "4 star", "count": 150 },
+			{ "name": "5 star", "count": 365 }
+		],
+		"status": "trending"
+	},
+	{
+		"image": "https://i.ibb.co.com/gMfYPTFd/demo-app-2.webp",
+		"title": "Chef’s Corner",
+		"companyName": "Company H",
+		"id": 8,
+		"description": "A cooking app with thousands of recipes.",
+		"size": 35,
+		"reviews": 480,
+		"ratingAvg": 4.5,
+		"downloads": 14000,
+		"ratings": [
+			{ "name": "1 star", "count": 20 },
+			{ "name": "2 star", "count": 30 },
+			{ "name": "3 star", "count": 70 },
+			{ "name": "4 star", "count": 170 },
+			{ "name": "5 star", "count": 210 }
+		],
+		"status": "trending"
+	},
+	{
+		"image": "https://i.ibb.co.com/N66P9Rkj/demo-app-3.webp",
+		"title": "WeatherNow",
+		"companyName": "Company I",
+		"id": 9,
+		"description": "A weather app with real-time forecasts.",
+		"size": 20,
+		"reviews": 320,
+		"ratingAvg": 4.2,
+		"downloads": 9000,
+		"ratings": [
+			{ "name": "1 star", "count": 15 },
+			{ "name": "2 star", "count": 25 },
+			{ "name": "3 star", "count": 50 },
+			{ "name": "4 star", "count": 120 },
+			{ "name": "5 star", "count": 130 }
+		],
+		"status": "normal"
+	},
+	{
+		"image": "https://i.ibb.co.com/twbQwb7L/demo-app-4.webp",
+		"title": "DailyDigest",
+		"companyName": "Company J",
+		"id": 10,
+		"description": "A news app with personalized feeds.",
+		"size": 30,
+		"reviews": 450,
+		"ratingAvg": 4.3,
+		"downloads": 12000,
+		"ratings": [
+			{ "name": "1 star", "count": 10 },
+			{ "name": "2 star", "count": 20 },
+			{ "name": "3 star", "count": 40 },
+			{ "name": "4 star", "count": 100 },
+			{ "name": "5 star", "count": 280 }
+		],
+		"status": "normal"
+	},
+	{
+		"image": "https://i.ibb.co.com/F4Gym9xp/demo-app-5.webp",
+		"title": "BudgetBuddy",
+		"companyName": "Company K",
+		"id": 11,
+		"description": "A finance app for managing your budget.",
+		"size": 40,
+		"reviews": 600,
+		"ratingAvg": 4.6,
+		"downloads": 18000,
+		"ratings": [
+			{ "name": "1 star", "count": 5 },
+			{ "name": "2 star", "count": 10 },
+			{ "name": "3 star", "count": 30 },
+			{ "name": "4 star", "count": 150 },
+			{ "name": "5 star", "count": 405 }
+		],
+		"status": "normal"
+	},
+	{
+		"image": "https://i.ibb.co.com/bM5TND2V/demo-app-6.webp",
+		"title": "Connectify",
+		"companyName": "Company L",
+		"id": 12,
+		"description": "A social app for connecting with friends.",
+		"size": 25,
+		"reviews": 400,
+		"ratingAvg": 4.4,
+		"downloads": 12000,
+		"ratings": [
+			{ "name": "1 star", "count": 20 },
+			{ "name": "2 star", "count": 30 },
+			{ "name": "3 star", "count": 60 },
+			{ "name": "4 star", "count": 150 },
+			{ "name": "5 star", "count": 220 }
+		],
+		"status": "normal"
+	},
+	{
+		"image": "https://i.ibb.co.com/h19Yy5z5/demo-app-1.webp",
+		"title": "BattleZone",
+		"companyName": "Company M",
+		"id": 13,
+		"description": "A gaming app with multiplayer options.",
+		"size": 50,
+		"reviews": 550,
+		"ratingAvg": 4.7,
+		"downloads": 20000,
+		"ratings": [
+			{ "name": "1 star", "count": 5 },
+			{ "name": "2 star", "count": 10 },
+			{ "name": "3 star", "count": 30 },
+			{ "name": "4 star", "count": 150 },
+			{ "name": "5 star", "count": 365 }
+		],
+		"status": "normal"
+	},
+	{
+		"image": "https://i.ibb.co.com/gMfYPTFd/demo-app-2.webp",
+		"title": "HealthMate",
+		"companyName": "Company N",
+		"id": 14,
+		"description": "A health app for tracking your diet.",
+		"size": 35,
+		"reviews": 480,
+		"ratingAvg": 4.5,
+		"downloads": 14000,
+		"ratings": [
+			{ "name": "1 star", "count": 20 },
+			{ "name": "2 star", "count": 30 },
+			{ "name": "3 star", "count": 70 },
+			{ "name": "4 star", "count": 170 },
+			{ "name": "5 star", "count": 210 }
+		],
+		"status": "normal"
+	},
+	{
+		"image": "https://i.ibb.co.com/N66P9Rkj/demo-app-3.webp",
+		"title": "LearnEase",
+		"companyName": "Company O",
+		"id": 15,
+		"description": "A learning app with interactive lessons.",
+		"size": 20,
+		"reviews": 320,
+		"ratingAvg": 4.2,
+		"downloads": 9000,
+		"ratings": [
+			{ "name": "1 star", "count": 15 },
+			{ "name": "2 star", "count": 25 },
+			{ "name": "3 star", "count": 50 },
+			{ "name": "4 star", "count": 120 },
+			{ "name": "5 star", "count": 130 }
+		],
+		"status": "normal"
+	},
+	{
+		"image": "https://i.ibb.co.com/twbQwb7L/demo-app-4.webp",
+		"title": "FocusPro",
+		"companyName": "Company P",
+		"id": 16,
+		"description": "A productivity app with task management.",
+		"size": 30,
+		"reviews": 450,
+		"ratingAvg": 4.3,
+		"downloads": 12000,
+		"ratings": [
+			{ "name": "1 star", "count": 10 },
+			{ "name": "2 star", "count": 20 },
+			{ "name": "3 star", "count": 40 },
+			{ "name": "4 star", "count": 100 },
+			{ "name": "5 star", "count": 280 }
+		],
+		"status": "normal"
+	},
+	{
+		"image": "https://i.ibb.co.com/F4Gym9xp/demo-app-5.webp",
+		"title": "DataGuard",
+		"companyName": "Company Q",
+		"id": 17,
+		"description": "A security app for protecting your data.",
+		"size": 40,
+		"reviews": 600,
+		"ratingAvg": 4.6,
+		"downloads": 18000,
+		"ratings": [
+			{ "name": "1 star", "count": 5 },
+			{ "name": "2 star", "count": 10 },
+			{ "name": "3 star", "count": 30 },
+			{ "name": "4 star", "count": 150 },
+			{ "name": "5 star", "count": 405 }
+		],
+		"status": "normal"
+	},
+	{
+		"image": "https://i.ibb.co.com/bM5TND2V/demo-app-6.webp",
+		"title": "ShopSmart",
+		"companyName": "Company R",
+		"id": 18,
+		"description": "A shopping app with deals and discounts.",
+		"size": 25,
+		"reviews": 400,
+		"ratingAvg": 4.4,
+		"downloads": 12000,
+		"ratings": [
+			{ "name": "1 star", "count": 20 },
+			{ "name": "2 star", "count": 30 },
+			{ "name": "3 star", "count": 60 },
+			{ "name": "4 star", "count": 150 },
+			{ "name": "5 star", "count": 220 }
+		],
+		"status": "normal"
+	},
+	{
+		"image": "https://i.ibb.co.com/h19Yy5z5/demo-app-1.webp",
+		"title": "Streamify",
+		"companyName": "Company S",
+		"id": 19,
+		"description": "A streaming app for movies and TV shows.",
+		"size": 50,
+		"reviews": 550,
+		"ratingAvg": 4.7,
+		"downloads": 20000,
+		"ratings": [
+			{ "name": "1 star", "count": 5 },
+			{ "name": "2 star", "count": 10 },
+			{ "name": "3 star", "count": 30 },
+			{ "name": "4 star", "count": 150 },
+			{ "name": "5 star", "count": 365 }
+		],
+		"status": "normal"
+	},
+	{
+		"image": "https://i.ibb.co.com/gMfYPTFd/demo-app-2.webp",
+		"title": "ToolBoxX",
+		"companyName": "Company T",
+		"id": 20,
+		"description": "A utility app with various tools.",
+		"size": 35,
+		"reviews": 480,
+		"ratingAvg": 4.5,
+		"downloads": 14000,
+		"ratings": [
+			{ "name": "1 star", "count": 20 },
+			{ "name": "2 star", "count": 30 },
+			{ "name": "3 star", "count": 70 },
+			{ "name": "4 star", "count": 170 },
+			{ "name": "5 star", "count": 210 }
+		],
+		"status": "normal"
+	}
+]
