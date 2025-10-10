@@ -94,10 +94,6 @@ const AppDetails = () => {
 					</div>
 				</div>
 			</div>
-			<div className="my-12 p-8">
-				<h1 className="text-2xl font-bold">Description: </h1>
-				<p className="text-[##627382]">{description}</p>
-			</div>
 
 			<div className="mt-8">
 				<h3 className="text-2xl font-bold mb-4">Ratings</h3>
@@ -114,6 +110,10 @@ const AppDetails = () => {
 						<Bar dataKey="count" fill="#FF8C00" />
 					</BarChart>
 				</ResponsiveContainer>
+			</div>
+			<div className="my-12 p-8">
+				<h1 className="text-2xl font-bold">Description: </h1>
+				<p className="text-[##627382]">{description}</p>
 			</div>
 		</div>
 	);
