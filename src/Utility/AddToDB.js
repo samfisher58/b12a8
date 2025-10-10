@@ -1,3 +1,5 @@
+import { toast } from "react-toastify";
+
 const getStoredApp = () =>{
     const storedAppSTR = localStorage.getItem("installed");
     if (storedAppSTR){
@@ -14,12 +16,13 @@ const getStoredApp = () =>{
 const addToStoredDB = (id) => {
     const storedAppData = getStoredApp();
     if (storedAppData.includes(id)){
-        alert("Already exists")
+        toast.error("Already exists!!!")
     }
     else{
         storedAppData.push(id);
         const data = JSON.stringify(storedAppData);
         localStorage.setItem("installed", data);
+        toast.success("App installed Successfully!!")
         
     }
 }

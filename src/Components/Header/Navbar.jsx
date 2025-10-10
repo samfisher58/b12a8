@@ -1,21 +1,42 @@
 import React from 'react';
 import { Github } from 'lucide-react';
 import { Link } from 'react-router';
+import { NavLink } from 'react-router';
 const logoPng = '/logo.png';
 
 const Navbar = () => {
 	const links = (
 		<>
-			<Link to="/">
-				<li className="mr-3">Home</li>
-			</Link>
-			<Link to="/allApps">
-				<li className="mr-3">Apps</li>
-			</Link>
-			<Link to="/installation">
-				<li className="mr-3">Installation</li>
-			</Link>
-
+			<li>
+				<NavLink
+					to="/"
+					className={({ isActive }) =>
+						`mr-3 font-bold ${isActive ? 'text-purple-600' : 'text-gray-700'}`
+					}
+				>
+					Home
+				</NavLink>
+			</li>
+			<li>
+				<NavLink
+					to="/allApps"
+					className={({ isActive }) =>
+						`mr-3 font-bold ${isActive ? 'text-purple-600' : 'text-gray-700'}`
+					}
+				>
+					Apps
+				</NavLink>
+			</li>
+			<li>
+				<NavLink
+					to="/installation"
+					className={({ isActive }) =>
+						`mr-3 font-bold ${isActive ? 'text-purple-600' : 'text-gray-700'}`
+					}
+				>
+					Installation
+				</NavLink>
+			</li>
 		</>
 	);
 	return (
@@ -30,13 +51,13 @@ const Navbar = () => {
 							viewBox="0 0 24 24"
 							stroke="currentColor"
 						>
-							{' '}
+							
 							<path
 								strokeLinecap="round"
 								strokeLinejoin="round"
 								strokeWidth="2"
 								d="M4 6h16M4 12h8m-8 6h16"
-							/>{' '}
+							/>
 						</svg>
 					</div>
 					<ul
