@@ -44,7 +44,7 @@ const AppDetails = () => {
 
 	return (
 		<div>
-			<div className="card card-side bg-base-100 shadow-sm">
+			<div className="card flex flex-col md:card-side bg-base-100 shadow-sm">
 				<figure>
 					<img src={image} alt="Movie" />
 				</figure>
@@ -55,7 +55,7 @@ const AppDetails = () => {
 						<span className=" text-purple-500 font-bold">{companyName} </span>
 					</p>
 
-					<div className="flex items-center gap-40 border-y-2 border-gray-200 p-8">
+					<div className="flex flex-col md:flex-row items-center justify-between gap-8 md:gap-20 border-y-2 border-gray-200 p-4 md:p-8">
 						<div>
 							<span className="w-[40px] h-[40px]">
 								<FcDownload />

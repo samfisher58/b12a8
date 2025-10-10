@@ -1,28 +1,69 @@
-import React, { Suspense } from 'react';
+import React, { useState, Suspense } from 'react';
 import { useLoaderData } from 'react-router';
 import EveryApp from '../EveryApp/EveryApp';
 
 const EveryApps = () => {
 	const data = useLoaderData();
+	const [filteredApps, setFilteredApps] = useState(data);
+	const [searchValue, setSearchValue] = useState(''); // temp state only for input
+
+	// Button-triggered search
+	const handleSearch = () => {
+		const search = searchValue.toLowerCase().trim();
+
+		if (!search) {
+			setFilteredApps(data);
+			return;
+		}
+
+		const matchedApps = data.filter(app =>
+			app.title.toLowerCase().includes(search)
+		);
+
+		setFilteredApps(matchedApps);
+	};
+
 	return (
 		<div>
 			<div className="text-center my-8">
 				<h1 className="text-5xl font-bold mb-5">Our All Applications</h1>
-				<p>
-					Explore All Apps on the Market developed by us. We code for Millions
-				</p>
-				<div className="flex justify-between">
-					<div className="flex gap-1">
-						<span>({data.length})</span> <h3>Apps Found</h3>
-					</div>
-					<input type="text" name="" id="" placeholder="Search app" />
-				</div>
+				<p>Explore All Apps on the Market developed by us. We code for Millions</p>
 
+				<div className="flex flex-col sm:flex-row justify-between items-center gap-3 my-5 px-4">
+					<div className="flex gap-2 items-center">
+						<span className="font-semibold text-gray-700">
+							({filteredApps.length})
+						</span>
+						<h3>Apps Found</h3>
+					</div>
+
+					<div className="flex gap-2">
+						<input
+							type="text"
+							value={searchValue}
+							onInput={e => setSearchValue(e.target.value)} // not onChange
+							placeholder="Search app"
+							className="input input-bordered input-sm w-full max-w-xs"
+						/>
+						<button
+							onClick={handleSearch}
+							className="btn btn-sm bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white"
+						>
+							Search
+						</button>
+					</div>
+				</div>
 				<Suspense fallback={<div>Loading...</div>}>
 					<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 p-4">
-						{data.map(singleApp => (
-							<EveryApp key={singleApp.id} singleApp={singleApp} />
-						))}
+						{filteredApps.length > 0 ? (
+							filteredApps.map(singleApp => (
+								<EveryApp key={singleApp.id} singleApp={singleApp} />
+							))
+						) : (
+							<p className="text-gray-500 col-span-full">
+								No apps found matching your search.
+							</p>
+						)}
 					</div>
 				</Suspense>
 			</div>

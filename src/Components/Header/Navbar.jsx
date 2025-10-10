@@ -12,7 +12,10 @@ const Navbar = () => {
 			<Link to="/allApps">
 				<li className="mr-3">Apps</li>
 			</Link>
-			<li>Installation</li>
+			<Link to="/installation">
+				<li className="mr-3">Installation</li>
+			</Link>
+
 		</>
 	);
 	return (
