@@ -1,6 +1,7 @@
 import React, { useState, Suspense } from 'react';
 import { useLoaderData } from 'react-router';
 import EveryApp from '../EveryApp/EveryApp';
+const logoPng = '/App-Error.png';
 
 const EveryApps = () => {
 	const data = useLoaderData();
@@ -27,7 +28,9 @@ const EveryApps = () => {
 		<div>
 			<div className="text-center my-8">
 				<h1 className="text-5xl font-bold mb-5">Our All Applications</h1>
-				<p>Explore All Apps on the Market developed by us. We code for Millions</p>
+				<p>
+					Explore All Apps on the Market developed by us. We code for Millions
+				</p>
 
 				<div className="flex flex-col sm:flex-row justify-between items-center gap-3 my-5 px-4">
 					<div className="flex gap-2 items-center">
@@ -41,7 +44,7 @@ const EveryApps = () => {
 						<input
 							type="text"
 							value={searchValue}
-							onInput={e => setSearchValue(e.target.value)} // not onChange
+							onInput={e => setSearchValue(e.target.value)}
 							placeholder="Search app"
 							className="input input-bordered input-sm w-full max-w-xs"
 						/>
@@ -60,9 +63,16 @@ const EveryApps = () => {
 								<EveryApp key={singleApp.id} singleApp={singleApp} />
 							))
 						) : (
-							<p className="text-gray-500 col-span-full">
-								No apps found matching your search.
-							</p>
+							<div className="col-span-full flex flex-col justify-center items-center h-[60vh]">
+								<p className="text-gray-500 text-lg mb-4 font-bold">
+									No apps found matching your search.
+								</p>
+								<img
+									src={logoPng}
+									alt="No apps"
+									className="object-contain"
+								/>
+							</div>
 						)}
 					</div>
 				</Suspense>
