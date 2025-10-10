@@ -64,7 +64,7 @@ const Banner = () => {
 				</div>
 
 				{/* Stats Section */}
-				<div className="bg-gradient-to-r from-[#632EE3] to-[#9F62F2] flex flex-col md:flex-row justify-around items-center p-8 text-white m gap-6">
+				<div className="bg-gradient-to-r from-[#632EE3] to-[#9F62F2] flex flex-col md:flex-row justify-around items-center p-8 text-white m gap-6 py-20">
 					<div className="text-center">
 						<p className="text-sm sm:text-base md:text-lg">Total Downloads</p>
 						<h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold">

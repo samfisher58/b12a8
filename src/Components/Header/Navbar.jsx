@@ -6,7 +6,9 @@ const logoPng = '/logo.png';
 const Navbar = () => {
 	const links = (
 		<>
-			<li className="mr-3">Home</li>
+			<Link to="/">
+				<li className="mr-3">Home</li>
+			</Link>
 			<Link to="/allApps">
 				<li className="mr-3">Apps</li>
 			</Link>

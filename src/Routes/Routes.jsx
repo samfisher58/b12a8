@@ -3,7 +3,7 @@ import { createBrowserRouter,} from 'react-router';
 import Root from '../Pages/Root/Root';
 import ErrorPage from '../Pages/ErrorPage/ErrorPage';
 import Home from '../Pages/Home/Home';
-// import AllApps from '../Pages/AllApps/AllApps';
+import EveryApps from '../Pages/EveryApps/EveryApps';
 
 export const router = createBrowserRouter([
 	{
@@ -17,11 +17,11 @@ export const router = createBrowserRouter([
 				path: '/',
 				Component: Home,
 			},
-			// {
-			// 	path: '/allApps',
-			// 	loader: () => fetch('appsData.json'),
-			// 	Component: AllApps,
-			// },
+			{
+				Component: EveryApps,
+				path: '/allApps',
+				loader: () => fetch('appsData.json'),
+			},
 		],
 	},
 ]);

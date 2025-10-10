@@ -1,5 +1,6 @@
 import React, { Suspense } from 'react';
 import App from '../App/App';
+import { Link } from 'react-router';
 
 const Apps = ({ appsData }) => {
 	// Filter only the trending apps
@@ -22,9 +23,11 @@ const Apps = ({ appsData }) => {
 			</Suspense>
 
 			<div className="flex justify-center mt-8">
-				<button className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white">
-					Show All
-				</button>
+				<Link to="/allApps">
+					<button className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white mb-5">
+						Show All
+					</button>
+				</Link>
 			</div>
 		</div>
 	);
