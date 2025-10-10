@@ -15,13 +15,6 @@ const ErrorPage = () => {
 					<p className="md:text-xl mb-4">
 						The page you are looking for is not available.
 					</p>
-					{/* <Link to="/">
-					<button className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white">
-					
-						Go Back!
-					</button>
-					</Link>  */}
-
 					<Link
 						to="/"
 						className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white"

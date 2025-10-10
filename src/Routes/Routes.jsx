@@ -4,6 +4,8 @@ import Root from '../Pages/Root/Root';
 import ErrorPage from '../Pages/ErrorPage/ErrorPage';
 import Home from '../Pages/Home/Home';
 import EveryApps from '../Pages/EveryApps/EveryApps';
+import About from '../Pages/About/About';
+import AppDetails from '../Pages/AppDetails/AppDetails';
 
 export const router = createBrowserRouter([
 	{
@@ -13,14 +15,23 @@ export const router = createBrowserRouter([
 		children: [
 			{
 				index: true,
-				loader: () => fetch('appsData.json'),
+				loader: () => fetch('/appsData.json'),
 				path: '/',
 				Component: Home,
 			},
 			{
 				Component: EveryApps,
 				path: '/allApps',
-				loader: () => fetch('appsData.json'),
+				loader: () => fetch('/appsData.json'),
+			},
+			{
+				path: '/about',
+				Component: About,
+			},
+			{
+				path: '/appDetails/:id',
+				loader: () => fetch('/appsData.json'),
+				Component: AppDetails,
 			},
 		],
 	},

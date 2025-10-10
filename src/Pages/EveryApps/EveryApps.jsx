@@ -4,8 +4,6 @@ import EveryApp from '../EveryApp/EveryApp';
 
 const EveryApps = () => {
 	const data = useLoaderData();
-	console.log(data);
-
 	return (
 		<div>
 			<div className="text-center my-8">
